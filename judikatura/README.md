@@ -21,4 +21,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 14 rozhodnutí,
 | NSS SR | [7Ssk/42/2024](NSS-SR-7Ssk-42-2024.md) | 26. 2. 2025 | rozsudok | § 7 | [NSS-SR-7Ssk-42-2024.md](NSS-SR-7Ssk-42-2024.md) |
 | NSS SR | [7Ssk/59/2025](NSS-SR-7Ssk-59-2025.md) | 28. 10. 2025 | rozsudok | § 17 | [NSS-SR-7Ssk-59-2025.md](NSS-SR-7Ssk-59-2025.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (40):** § 1, § 2, § 4, § 8, § 10, § 11, § 12, § 14, § 15, § 18, § 19, § 20, § 21, § 22, § 23, § 25, § 28, § 29, § 30, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38a, § 39a, § 39b, § 39c, § 39d, § 39e, § 39f, § 39g, § 39h, § 39i, § 39j, § 39k, § 40, § 41
+**Judikatúra priamo v texte komentára**
+
+[§ 12](../01-chapter.md#-12)
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (39):** § 1, § 2, § 4, § 8, § 10, § 11, § 14, § 15, § 18, § 19, § 20, § 21, § 22, § 23, § 25, § 28, § 29, § 30, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38a, § 39a, § 39b, § 39c, § 39d, § 39e, § 39f, § 39g, § 39h, § 39i, § 39j, § 39k, § 40, § 41
